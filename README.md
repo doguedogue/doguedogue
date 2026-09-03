@@ -110,4 +110,13 @@
   </tr>
 </table>
 
+### Google Skills 🤺
+    
+<table border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+      <td align="center"><a href="https://www.skills.google/public_profiles/67412b1f-dbeb-4ee4-905b-e4db17c72ef0" target="_blank"><img width="118" height="31" src="https://github.com/user-attachments/assets/d99f597c-b234-4b36-ae9d-ac650dbc87b2" /></a></td>
+      <td align="center"><a href="https://www.skills.google/public_profiles/bab1f627-1970-4262-b39b-f18581f2bbc6" target="_blank"><img width="118" height="31" src="https://github.com/user-attachments/assets/ff137534-d0ef-4444-84bc-48da5d99a9c7" /></a></td>
+  </tr>
+</table>
+
 </div>
